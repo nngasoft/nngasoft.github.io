@@ -1,0 +1,185 @@
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  color: #333;
+  background-color: #d3d3d3;
+  font-family: 'Arial', 'Verdana', sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 30px;
+}
+
+.logo {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.logo img {
+  height: 78px;
+  width: auto;
+  display: block;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.menu a
+{
+	text-decoration: none;
+	line-height: 1;
+	transition: color 0.2s ease;
+}
+.menu a:hover
+{
+	color: #0066ff;
+}
+.menu ul
+{
+	display: flex;
+	gap: 24px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.search-wrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-form {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.search-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.search-form button {
+  flex-shrink: 0; /* кнопка всегда плотно прижата к полю ввода */
+  padding: 6px 14px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 0 6px 6px 0;
+  background: #fff;
+  cursor: pointer;
+}
+
+.search-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0 0;
+  padding: 6px 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 200;
+}
+
+.search-dropdown.open {
+  display: block;
+}
+
+.search-dropdown li a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+}
+
+.search-dropdown li a:hover {
+  background-color: #f0f0f0;
+}
+
+.search-form input
+{
+	width: 100%;
+	padding: 6px 12px;
+	font-size: 14px;
+	border: 1px solid #d1d5db;
+	border-right: none;
+	border-radius: 6px 0 0 6px;
+	outline: none;
+}
+
+
+body
+{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #f8f9fa;
+}
+
+main
+{
+	margin-inline: 24px;
+}
+
+.intro
+{
+	max-width: 50ch;
+	overflow-wrap: break-word;
+	hyphens: auto;
+	text-wrap: pretty;
+}
+
+
+footer
+{
+	font-family: Arial;
+	font-size: 10px;
+	text-align: center;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.box img
+{
+	width: 280px;
+	height: 195px;
+	flex-shrink: 0;
+	object-fit: cover;
+	display: block;
+	margin-top: 24px;
+}
+
+.program-list a
+{
+	text-decoration: none;
+}
+
+.program-list ul
+{
+	list-style: none;
+}
